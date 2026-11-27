@@ -10,7 +10,6 @@ A responsive, static business website matching Jack's approved navy-and-gold bus
 - Email: **jackyavno@gmail.com**
 - Clock restoration and repair, antique and modern
 - Grandfather, wall, mantel, and cuckoo clocks
-- Free estimates
 - Buy, sell, and trade clocks
 
 No address, hours, service area, customer reviews, or experience claims have been invented.
@@ -35,7 +34,6 @@ GitHub Pages publishes the repository's `main` branch, from the root directory. 
 - `styles.css`: responsive layout and navy-and-gold theme
 - `script.js`: mobile navigation and footer year; the content and contact links work without JavaScript
 - `assets/grandfather-clock.png`: transparent clock illustration generated with Imagegen from the approved business card
-- `assets/business-card.png`: approved business card used for link previews
 - `assets/phone-qr.svg`: vector QR code for `tel:+15195620485`
 
 The website has no third-party scripts, font services, analytics, cookies, forms, or backend. Call and email links open the visitor's configured phone or email app.
