@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nanotax.github.io/jacks-clock-repair/sitemap.xml
