@@ -2,7 +2,7 @@
 
 A responsive, static business website matching Jack's approved navy-and-gold business card.
 
-**Website:** https://nanotax.github.io/jacks-clock-repair/
+**Website:** https://demo.itnow.com/jacks-clock-repair/
 
 ## Business details
 
@@ -27,7 +27,7 @@ Open http://localhost:4173 in your browser.
 
 ## Publish
 
-GitHub Pages publishes the repository's `main` branch, from the root directory. Changes pushed to `main` are automatically published. The `.nojekyll` file ensures the files are served as a static site.
+GitHub Pages publishes the repository's `main` branch, from the root directory. Changes pushed to `main` are automatically published. The `.nojekyll` file ensures the files are served as a static site. The URL inherits the account's existing `demo.itnow.com` domain; HTTPS is enabled for this project.
 
 ## Edit
 
